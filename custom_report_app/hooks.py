@@ -4,7 +4,10 @@ app_publisher = "Asdamsoft"
 app_description = "custom print format for core reports"
 app_email = "info@asdamsoft.com"
 app_license = "mit"
-
+override_whitelisted_methods = {
+    "erpnext.accounts.report.general_ledger.general_ledger.export_pdf": 
+        "custom_report_formats.overrides.general_ledger.export_pdf"
+}
 # Apps
 # ------------------
 
